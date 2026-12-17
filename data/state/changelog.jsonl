@@ -48,3 +48,12 @@
 {"at":"2026-12-17T16:32:16Z","action":"radar-scan","scanned":38,"queued":1,"excluded":0,"skipped":37,"watermark":"2026-12-17"}
 {"at":"2026-12-17T16:32:19Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":2}
 {"at":"2026-12-17T21:12:02Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-17T21:37:20Z","action":"exclude","repo":"ygx2378/awesome-fable-5-2-games","id":1455489419,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:24Z","action":"exclude","repo":"jxzzlfh/awesome-stars","id":572341295,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:24Z","action":"exclude","repo":"1c7/chinese-independent-developer","id":104337773,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:29Z","action":"exclude","repo":"GuoCoder/awesome-html-games","id":1458229715,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:32Z","action":"exclude","repo":"cvocaloid-community/awesome-cvocaloid","id":1499973160,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:32Z","action":"exclude","repo":"lsasw/my-awesome-stars","id":1232660461,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:33Z","action":"exclude","repo":"p33333333333333l/realms-beyond","id":1481990967,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:34Z","action":"exclude","repo":"luismanfroni/awesome-stars","id":210922476,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:37:40Z","action":"catalog-scan","scanned":76,"queued":0,"excluded":8,"updated":0,"water":"2026-12-17"}
