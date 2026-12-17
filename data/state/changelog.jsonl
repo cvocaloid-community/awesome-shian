@@ -1,1 +1,47 @@
 {"at":"2026-12-17T09:58:42Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:02:19Z","action":"exclude","repo":"IceTiki/ruoli-sign-optimization","id":391535360,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:02:22Z","action":"exclude","repo":"androidmumo/Bing-upyun","id":290217217,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:02:23Z","action":"exclude","repo":"tluy/skill-zine-summary","id":1324071199,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:02:29Z","action":"exclude","repo":"chenyl8848/great-open-source-project","id":595514462,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"king-shian/shian","id":215494727,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"BrunoDG/Moralizada_ShiandeGames","id":765304380,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"an81109/shian","id":623074003,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shianwei0-sketch/Shian","id":1074109684,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"SHIAB70/shian","id":740570820,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian771/shian","id":1260091742,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"yangshisan830/shian","id":214957335,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"05170764/shian","id":250476815,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"lishian/shian","id":98364762,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"itiseasy0707/shian","id":296492353,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"abooduck/shian","id":564374759,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shisan555/shian","id":1308567326,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"jifeil535-arch/shian","id":1254065869,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"Shayan671a/Sh","id":709553719,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian-shian-shian/shi","id":1270019342,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"InezWorkspace/SHIANLIANGPETROLEUM","id":1456354753,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"iiiinfo/jaaj","id":973745285,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shianfei/hello-world","id":67280805,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"Shiang1023/Shiang1023","id":660486483,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"Damiaoo/shian9025","id":127694226,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"ShianZhang/ShianZhang","id":359100320,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shianyi1/shianyi1","id":452631106,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shianna21/shianna21","id":749168901,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian6245/shian6245","id":347692808,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shiana2727/shiana2727","id":380337655,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"FRC-4815-ElectroPanthers/Shianne4815","id":49773875,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shiancheng2020/shiancheng2020","id":380140157,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shiandra1130/shiandra1130","id":383370268,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian456/shian456","id":778646323,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"sinushinas121/shians2007","id":867138875,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian0416/shian0416","id":807700417,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"sinushinas121/shians121","id":867658256,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian123789/shian123789","id":477615761,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"Shian-arch/shian0213","id":244755914,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"ShiangHu/ShiangHu","id":377026401,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian13/shian13","id":476614132,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"ShiangC/ShiangC","id":424766597,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shiang7645/shiang7645","id":28549351,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"SHIAN15/SHIAN15","id":387793020,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"00FC00/shianxian1.0","id":64719163,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"exclude","repo":"shian-cr/shian-cr","id":488487869,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:02:30Z","action":"catalog-scan","scanned":299,"queued":1,"excluded":45,"updated":0,"water":"2026-12-17"}
