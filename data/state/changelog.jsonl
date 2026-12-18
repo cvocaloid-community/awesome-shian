@@ -60,3 +60,4 @@
 {"at":"2026-12-18T00:32:53Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-18"}
 {"at":"2026-12-18T03:03:40Z","action":"exclude","repo":"kkone1238899/x-viral-video-directing","id":1413837519,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-18T03:03:43Z","action":"catalog-scan","scanned":84,"queued":0,"excluded":1,"updated":0,"water":"2026-12-18"}
+{"at":"2026-12-18T06:33:17Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-18"}
