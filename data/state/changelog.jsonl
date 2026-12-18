@@ -61,3 +61,6 @@
 {"at":"2026-12-18T03:03:40Z","action":"exclude","repo":"kkone1238899/x-viral-video-directing","id":1413837519,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-18T03:03:43Z","action":"catalog-scan","scanned":84,"queued":0,"excluded":1,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-18T06:33:17Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-18"}
+{"at":"2026-12-18T11:44:10Z","action":"exclude","repo":"soycodetrail/ai-books-treasury","id":1351870103,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T11:44:20Z","action":"exclude","repo":"liutaocode/Video-Generation-arxiv-daily","id":1039817106,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T11:44:21Z","action":"catalog-scan","scanned":66,"queued":0,"excluded":2,"updated":0,"water":"2026-12-18"}
