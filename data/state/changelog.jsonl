@@ -57,3 +57,4 @@
 {"at":"2026-12-17T21:37:33Z","action":"exclude","repo":"p33333333333333l/realms-beyond","id":1481990967,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:37:34Z","action":"exclude","repo":"luismanfroni/awesome-stars","id":210922476,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:37:40Z","action":"catalog-scan","scanned":76,"queued":0,"excluded":8,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-18T00:32:53Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-18"}
