@@ -89,3 +89,4 @@
 {"at":"2026-12-20T11:21:01Z","action":"exclude","repo":"CyberYui/hello-Github","id":124845702,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T11:21:02Z","action":"exclude","repo":"shian-0713/calendars_test","id":1504007016,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-20T11:21:03Z","action":"catalog-scan","scanned":71,"queued":0,"excluded":3,"updated":0,"water":"2026-12-20"}
+{"at":"2026-12-20T12:31:47Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-20"}
