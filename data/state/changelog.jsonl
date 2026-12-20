@@ -96,3 +96,4 @@
 {"at":"2026-12-20T20:53:47Z","action":"exclude","repo":"TianGetsuKin/suzunaan-indie-patches","id":1504017532,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T20:53:47Z","action":"exclude","repo":"jaxxchen003/awesome-codex-skills","id":1449622200,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T20:53:48Z","action":"catalog-scan","scanned":92,"queued":0,"excluded":2,"updated":0,"water":"2026-12-20"}
+{"at":"2026-12-20T21:34:56Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-20"}
