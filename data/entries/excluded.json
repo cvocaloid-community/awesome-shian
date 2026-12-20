@@ -122,6 +122,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1449622200,
+      "full_name": "jaxxchen003/awesome-codex-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1254065869,
       "full_name": "jifeil535-arch/shian",
       "reason": "empty repository",
@@ -364,6 +370,12 @@
     {
       "id": 1333636092,
       "full_name": "soycodetrail/deepseek-harness-plugins",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
+    },
+    {
+      "id": 1504017532,
+      "full_name": "TianGetsuKin/suzunaan-indie-patches",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-20"
     },
