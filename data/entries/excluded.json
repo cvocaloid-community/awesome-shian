@@ -362,6 +362,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1505050862,
+      "full_name": "sisicat77/ai-tide-inner-name",
+      "reason": "empty repository",
+      "at": "2026-12-21"
+    },
+    {
       "id": 1351870103,
       "full_name": "soycodetrail/ai-books-treasury",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -384,6 +390,12 @@
       "full_name": "tluy/skill-zine-summary",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1420307379,
+      "full_name": "UnderleveledBuilder/awesome-novel-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
     },
     {
       "id": 214957335,
