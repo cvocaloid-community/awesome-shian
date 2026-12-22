@@ -20,6 +20,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1506499889,
+      "full_name": "2227928593-cloud/haigou_game",
+      "reason": "empty repository",
+      "at": "2026-12-22"
+    },
+    {
       "id": 564374759,
       "full_name": "abooduck/shian",
       "reason": "empty repository",
@@ -162,6 +168,12 @@
       "full_name": "kkone1238899/x-viral-video-directing",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1413856267,
+      "full_name": "kkone1238899/x-viral-video-prompt-opt",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-22"
     },
     {
       "id": 98364762,
