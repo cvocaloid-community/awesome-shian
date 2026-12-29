@@ -168,3 +168,5 @@
 {"at":"2026-12-29T01:52:02Z","action":"radar-scan","scanned":29,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-29"}
 {"at":"2026-12-29T02:22:24Z","action":"catalog-scan","scanned":29,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T09:31:40Z","action":"radar-scan","scanned":21,"queued":0,"excluded":0,"skipped":20,"watermark":"2026-12-29"}
+{"at":"2026-12-29T14:10:55Z","action":"exclude","repo":"ReSerendipity/Tengwangge-Code2Video","id":1516504897,"reason":"archived","actor":"automation"}
+{"at":"2026-12-29T14:11:08Z","action":"catalog-scan","scanned":95,"queued":0,"excluded":1,"updated":0,"water":"2026-12-29"}
