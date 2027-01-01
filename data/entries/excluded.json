@@ -80,6 +80,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1331615444,
+      "full_name": "enhansome/enhansome-Awesome-GitHub-Repo",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2027-01-01"
+    },
+    {
       "id": 49773875,
       "full_name": "FRC-4815-ElectroPanthers/Shianne4815",
       "reason": "empty repository",
@@ -96,6 +102,12 @@
       "full_name": "GuoCoder/awesome-html-games",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1520597912,
+      "full_name": "HLT110714/APEX-VELOCITY",
+      "reason": "empty repository",
+      "at": "2027-01-01"
     },
     {
       "id": 408494701,
