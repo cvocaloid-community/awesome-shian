@@ -192,3 +192,5 @@
 {"at":"2027-01-01T14:07:25Z","action":"exclude","repo":"HLT110714/APEX-VELOCITY","id":1520597912,"reason":"empty repository","actor":"automation"}
 {"at":"2027-01-01T14:07:34Z","action":"exclude","repo":"enhansome/enhansome-Awesome-GitHub-Repo","id":1331615444,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2027-01-01T14:07:37Z","action":"catalog-scan","scanned":78,"queued":0,"excluded":2,"updated":0,"water":"2027-01-01"}
+{"at":"2027-01-01T16:44:21Z","action":"exclude","repo":"mcxianyujun/mcxianyujun","id":1520722500,"reason":"empty","actor":"automation"}
+{"at":"2027-01-01T16:44:23Z","action":"radar-scan","scanned":18,"queued":0,"excluded":1,"skipped":17,"watermark":"2027-01-01"}
